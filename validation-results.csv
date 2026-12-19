@@ -1,0 +1,6 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Input file exists,File available,True,PASS,Validated using supplied mock input
+T02,Required input fields,"['timestamp', 'sensor_id', 'watts', 'voltage']",True,PASS,Validated using supplied mock input
+T03,Reading and sensor count,160 readings and 8 sensors,160 readings and 8 sensors,PASS,Validated using supplied mock input
+T04,Average power and voltage,256.93 W and 7.54,256.93 W and 7.54,PASS,Validated using supplied mock input
+T05,Alert readings count,101,101,PASS,Validated using supplied mock input
